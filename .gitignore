@@ -1,0 +1,11 @@
+# Executables generes par la compilation
+*.exe
+*.out
+build/
+
+# Fichier de donnees du mini-projet
+etudiants.txt
+
+# Fichiers temporaires d'editeur
+*.swp
+.DS_Store
